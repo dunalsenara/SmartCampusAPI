@@ -96,7 +96,7 @@ SmartCampusAPI/
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/SmartCampusAPI.git
+git clone https://github.com/dunalsenara/SmartCampusAPI.git
 cd SmartCampusAPI
 ```
 
@@ -296,7 +296,7 @@ HATEOAS refers to incorporating navigational links in API responses so that the 
 
 **Q: Should a list endpoint return only IDs or full objects?**
 
-Returning only IDs in a list response minimises payload size and server processing, which matters when there are thousands of rooms. However, clients then need to make a separate GET request per ID to retrieve usable data, multiplying network round trips (the N+1 problem). Returning full room objects delivers all data in one call, reducing latency for clients that need details, but increases payload size and serialisation cost. The optimal strategy depends on use case — a dashboard listing room names needs full objects, while an internal reference-check only needs IDs. This API returns full objects for simplicity and usability.
+Returning only IDs in a list response minimises payload size and server processing, which matters when there are thousands of rooms. However, clients then need to make a separate GET request per ID to retrieve usable data, multiplying network round trips (the N+1 problem). Returning full room objects delivers all data in one call, reducing latency for clients that need details, but increases payload size and serialisation cost. The optimal strategy depends on use case a dashboard listing room names needs full objects, while an internal reference-check only needs IDs. This API returns full objects for simplicity and usability.
 
 **Q: Is DELETE idempotent in this implementation?**
 
